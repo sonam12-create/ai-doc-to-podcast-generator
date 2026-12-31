@@ -1,0 +1,36 @@
+{
+  "name": "ai-doc-to-podcast-backend",
+  "version": "1.0.0",
+  "description": "Backend for the AI Doc-to-Podcast Generator — an educational Agentic AI demo (Plan-and-Execute + Reflection + RAG + MCP + TTS).",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "dev:watch": "node --watch server.js"
+  },
+  "keywords": [
+    "genai",
+    "agentic-ai",
+    "rag",
+    "mcp",
+    "plan-and-execute",
+    "reflection",
+    "text-to-speech"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "ffmpeg-static": "^5.2.0",
+    "fs-extra": "^11.2.0",
+    "multer": "^1.4.5-lts.1",
+    "openai": "^6.0.0",
+    "pdf-parse": "^1.1.1",
+    "say": "^0.16.0"
+  }
+}

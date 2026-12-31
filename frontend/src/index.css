@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-ink-950 text-gray-100 antialiased;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    Helvetica, Arial, sans-serif;
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl border border-white/5 bg-ink-800 shadow-card;
+  }
+
+  .card-inset {
+    @apply rounded-xl border border-white/5 bg-ink-900;
+  }
+
+  .section-title {
+    @apply text-[11px] font-semibold uppercase tracking-[0.14em] text-gray-500;
+  }
+
+  .nav-item {
+    @apply flex items-center gap-3 rounded-xl px-3 py-2 text-sm text-gray-400
+      transition hover:bg-white/5 hover:text-gray-100;
+  }
+
+  .nav-item-active {
+    @apply bg-brand-600/15 text-white;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-ink-600 rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-ink-500;
+}
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
